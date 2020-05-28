@@ -11,5 +11,5 @@ Wemos remote - проект для керування авто моделлю з
 * ESPAudio https://github.com/earlephilhower/ESP8266Audio
 
 При необхідності скетч можна редагувати у середовищі Arduino IDE.
-
+[Як прошити?](https://github.com/KushlaVR/WemosRemote/wiki/%D0%9F%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0)
 
